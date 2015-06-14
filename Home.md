@@ -1,5 +1,5 @@
 ### Welcome to the Zombie Fortress Server wiki!
 
-* SetUp
+* [Setup](https://github.com/oisin100/ZombieFortress/wiki/Setup)
 * Basics
 * Getting plugins
